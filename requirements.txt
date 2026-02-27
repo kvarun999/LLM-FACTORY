@@ -1,0 +1,13 @@
+transformers
+datasets
+peft
+trl
+bitsandbytes
+accelerate
+wandb
+fastapi
+uvicorn
+python-dotenv
+evaluate
+rouge_score
+sacrebleu
