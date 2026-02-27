@@ -1,0 +1,26 @@
+# Git 
+.git
+.gitignore
+
+# Environments & Secrets
+.env
+venv
+env
+ml_basics
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# --- PREVENT BUILD CONTEXT BLOAT ---
+# We do not want Docker trying to copy 2GB of weights or thousands of WandB 
+# logs into the build context before spinning up the container!
+data/
+models/
+results/
+wandb/

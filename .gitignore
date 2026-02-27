@@ -1,0 +1,37 @@
+# Environments & Secrets
+.env
+venv/
+env/
+ml_basics/
+
+# Weights & Biases
+wandb/
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebooks (if you used them for testing)
+.ipynb_checkpoints
+
+# OS & Editor generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- PROJECT SPECIFIC RULES ---
+
+# Ignore the actual data files, but KEEP the directory structures
+data/processed/*.json
+!data/processed/.gitkeep
+
+# Ignore the massive LoRA weights and configs, but KEEP the directory structure
+models/fine_tuned_adapter/*
+!models/fine_tuned_adapter/.gitkeep
+
+# Ignore the evaluation outputs, but KEEP the directory structure
+results/*
+!results/.gitkeep
